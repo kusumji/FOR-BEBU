@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>For Siddharth — 11.12.2026 ✦</title>
-<meta name="description" content="Something is being sketched for Siddharth's birthday.">
+<title>For Bebu — 11.12.2026 ✦</title>
+<meta name="description" content="Something is being sketched for your birthday.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#FCF5E8;
-  --card:#FFFBF2;
+  --card:#FFFDF7;
+  --tile:#F9F0DF;
   --ink:#2C2224;
-  --muted:#6E5C5E;
-  --line-hi:#C6AE8A;
+  --muted:#736163;
+  --border:rgba(44,34,36,.16);
   --red:#D93848;
   --sun:#FDE047;
   --serif:"Instrument Serif", Georgia, serif;
@@ -27,116 +28,157 @@ html,body{height:100%}
 body{
   min-height:100vh;
   background:
-    radial-gradient(620px 420px at 18% 18%, rgba(253,224,71,.32), transparent 60%),
-    radial-gradient(600px 440px at 84% 78%, rgba(244,114,138,.24), transparent 60%),
-    radial-gradient(500px 360px at 50% 50%, rgba(167,215,160,.22), transparent 60%),
-    radial-gradient(circle, rgba(140,115,90,.14) 1px, transparent 1.2px) 0 0/22px 22px,
+    radial-gradient(640px 440px at 14% 16%, rgba(253,224,71,.24), transparent 62%),
+    radial-gradient(620px 440px at 86% 84%, rgba(244,114,138,.18), transparent 62%),
+    radial-gradient(circle, rgba(140,115,90,.12) 1px, transparent 1.2px) 0 0/22px 22px,
     var(--paper);
-  color:var(--ink);font-family:var(--sans);
-  display:grid;place-items:center;padding:24px;text-align:center;
-  overflow:hidden;-webkit-font-smoothing:antialiased;user-select:none
-}
-.pencil{filter:url(#pencil-fx)}
-
-.doodle-bg{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
-.doodle-bg svg{position:absolute;opacity:.52;animation:floaty 10s ease-in-out infinite}
-.doodle-bg svg:nth-child(2n){animation-duration:13s;animation-delay:-3s}
-.doodle-bg svg:nth-child(3n){animation-duration:11s;animation-delay:-6s}
-@keyframes floaty{
-  0%,100%{transform:translateY(0) rotate(var(--r0,0deg))}
-  50%{transform:translateY(-10px) rotate(calc(var(--r0,0deg) + 5deg))}
+  color:var(--ink);
+  font-family:var(--sans);
+  display:grid;
+  place-items:center;
+  padding:24px;
+  -webkit-font-smoothing:antialiased;
+  user-select:none;
 }
 
 .card{
-  position:relative;z-index:2;max-width:560px;width:100%;padding:42px 26px 34px;
-  background:var(--card);border:2.2px solid var(--ink);
-  border-radius:26px 22px 24px 20px;box-shadow:7px 8px 0 var(--ink)
+  position:relative;
+  z-index:2;
+  max-width:520px;
+  width:100%;
+  padding:48px 36px 40px;
+  background:var(--card);
+  border:1.8px solid var(--ink);
+  border-radius:28px;
+  box-shadow:0 20px 48px rgba(44,34,36,.07), 5px 6px 0 var(--ink);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
 }
+@media (max-width:480px){
+  .card{padding:40px 20px 32px;border-radius:24px}
+}
+
 .tape{
-  position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-2deg);
-  width:72px;height:18px;border-radius:2px;opacity:.88;
+  position:absolute;
+  top:-9px;
+  left:50%;
+  transform:translateX(-50%) rotate(-1.5deg);
+  width:68px;
+  height:16px;
+  border-radius:2px;
+  opacity:.88;
   background:repeating-linear-gradient(-45deg,rgba(234,179,8,.82) 0 6px,rgba(253,224,71,.88) 6px 12px);
-  box-shadow:0 2px 5px rgba(44,34,36,.16)
+  box-shadow:0 2px 6px rgba(44,34,36,.14);
 }
+
 .chip{
-  display:inline-flex;gap:8px;align-items:center;border:1.8px solid var(--ink);
-  background:var(--sun);border-radius:999px;padding:5px 14px;
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);font-weight:600;
-  box-shadow:2px 2px 0 var(--ink)
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 14px;
+  border-radius:999px;
+  border:1.5px solid var(--ink);
+  background:var(--sun);
+  font-family:var(--mono);
+  font-size:10.5px;
+  font-weight:600;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--ink);
+  box-shadow:2px 2px 0 var(--ink);
 }
-.chip i{width:7px;height:7px;border-radius:50%;background:var(--red)}
+.chip i{width:6px;height:6px;border-radius:50%;background:var(--red)}
 
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,8.8vw,70px);line-height:1;margin:16px 0 24px}
-.em-pencil{position:relative;display:inline-block;font-style:italic;color:var(--red)}
+h1{
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(38px, 7.2vw, 56px);
+  line-height:1.05;
+  letter-spacing:-.01em;
+  margin:22px 0 28px;
+}
+.em-pencil{
+  position:relative;
+  display:inline-block;
+  font-style:italic;
+  color:var(--red);
+}
 .em-pencil::after{
-  content:"";position:absolute;left:-4px;right:-4px;bottom:3px;height:11px;z-index:-1;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 14' preserveAspectRatio='none'%3E%3Cpath d='M2 10 Q45 3 90 9 T178 6' fill='none' stroke='%23FDE047' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  content:"";
+  position:absolute;
+  left:-2px;
+  right:-2px;
+  bottom:2px;
+  height:9px;
+  z-index:-1;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 14' preserveAspectRatio='none'%3E%3Cpath d='M2 10 Q45 4 90 9 T178 6' fill='none' stroke='%23FDE047' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;
 }
 
-.count{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.count{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:12px;
+  width:100%;
+  max-width:392px;
+}
+@media (max-width:420px){
+  .count{gap:8px}
+}
 .count div{
-  background:var(--paper);border:2px solid var(--ink);border-radius:16px 14px 18px 13px;
-  padding:12px 10px;min-width:74px;box-shadow:3px 3px 0 var(--ink);transform:rotate(var(--tilt,0deg))
+  background:var(--tile);
+  border:1.5px solid var(--ink);
+  border-radius:16px;
+  padding:16px 6px 14px;
+  box-shadow:2px 3px 0 rgba(44,34,36,.14);
 }
-.count div:nth-child(1){background:#FFE8EC;--tilt:-2deg}
-.count div:nth-child(2){background:#FEF7D1;--tilt:1.5deg}
-.count div:nth-child(3){background:#E7F5E4;--tilt:-1.2deg}
-.count div:nth-child(4){background:#E3F2FB;--tilt:2deg}
-.count strong{display:block;font-family:var(--serif);font-size:40px;line-height:1}
-.count small{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.count strong{
+  display:block;
+  font-family:var(--serif);
+  font-weight:400;
+  font-variant-numeric:tabular-nums;
+  font-size:clamp(30px, 6vw, 38px);
+  line-height:1;
+  margin-bottom:6px;
+}
+.count small{
+  display:block;
+  font-family:var(--mono);
+  font-size:9.5px;
+  font-weight:600;
+  color:var(--muted);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
 
-.sub{margin-top:22px;font-family:var(--hand);font-size:26px;color:var(--red);line-height:1.25}
-.hint{margin-top:8px;font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.06em}
-canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:10}
+.sub{
+  margin-top:26px;
+  font-family:var(--hand);
+  font-size:24px;
+  color:var(--red);
+  line-height:1.25;
+}
+.hint{
+  margin-top:8px;
+  font-family:var(--mono);
+  font-size:10px;
+  color:var(--muted);
+  letter-spacing:.08em;
+}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <filter id="pencil-fx" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
-  </defs>
-</svg>
-
-<div class="doodle-bg pencil" aria-hidden="true">
-  <svg width="76" height="76" viewBox="0 0 80 80" style="left:6%;top:14%;--r0:-10deg">
-    <path d="M40 66 V42" stroke="#4D7C46" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="40" cy="30" r="16" fill="#F4728A" stroke="#2C2224" stroke-width="2"/>
-    <path d="M32 28 C32 21 48 21 48 28 C48 36 34 38 34 29" fill="none" stroke="#9F1239" stroke-width="2.2" stroke-linecap="round"/>
-  </svg>
-  <svg width="78" height="78" viewBox="0 0 80 80" style="right:7%;top:18%;--r0:8deg">
-    <g fill="#FDE047" stroke="#2C2224" stroke-width="1.8">
-      <ellipse cx="40" cy="14" rx="6" ry="11"/><ellipse cx="40" cy="66" rx="6" ry="11"/>
-      <ellipse cx="14" cy="40" rx="11" ry="6"/><ellipse cx="66" cy="40" rx="11" ry="6"/>
-    </g>
-    <circle cx="40" cy="40" r="12" fill="#78350F" stroke="#2C2224" stroke-width="2"/>
-  </svg>
-  <svg width="74" height="82" viewBox="0 0 80 90" style="left:8%;bottom:12%;--r0:5deg">
-    <path d="M38 78 V48" stroke="#8B5E3C" stroke-width="5" stroke-linecap="round"/>
-    <path d="M18 52 C14 34 28 24 40 20 C54 24 66 34 62 52 C54 58 26 58 18 52 Z" fill="#A7D7A0" stroke="#2C2224" stroke-width="2.2"/>
-  </svg>
-  <svg width="70" height="70" viewBox="0 0 70 70" style="right:8%;bottom:14%;--r0:-8deg">
-    <path d="M35 54 C20 43 15 32 21 24 C26 18 33 21 35 28 C37 21 44 18 49 24 C55 32 50 43 35 54 Z" fill="#D93848" stroke="#2C2224" stroke-width="2.2"/>
-  </svg>
-</div>
-
 <main class="card">
   <div class="tape"></div>
-  <svg class="pencil" width="120" height="56" viewBox="0 0 120 56" style="margin:0 auto 10px" aria-hidden="true">
-    <path d="M38 44 V24" stroke="#4D7C46" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="38" cy="20" r="12" fill="#F4728A" stroke="#2C2224" stroke-width="2"/>
-    <path d="M56 32 Q70 12 80 28" fill="none" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M94 42 C82 33 78 23 84 17 C88 13 93 15 94 21 C95 15 100 13 104 17 C110 23 106 33 94 42 Z" fill="#D93848" stroke="#2C2224" stroke-width="2"/>
-  </svg>
   <span class="chip"><i></i> Storyboard in progress</span>
-  <h1>Something is <em class="em-pencil">sketched</em><br>for your birthday ✦</h1>
+  <h1>Something is <em class="em-pencil">sketched</em><br>for you, Bebu</h1>
   <div class="count" id="count"></div>
-  <p class="sub" id="msg">Come back on 11 Dec · painted just for you, Siddharth 🎨</p>
-  <p class="hint">tap anywhere for sparkles ✨</p>
+  <p class="sub" id="msg">Unlocks 11 Dec at 12:00 AM · made just for you</p>
+  <p class="hint">tap anywhere for flowers &amp; sparkles</p>
 </main>
 
 <canvas id="fx"></canvas>
@@ -147,8 +189,8 @@ const TARGET = new Date("2026-12-11T00:00:00").getTime();
 function tick(){
   let d = Math.max(0, TARGET - Date.now());
   if (d === 0){
-    document.getElementById('count').innerHTML = `<div><strong>🎉</strong><small>11 Dec</small></div>`;
-    document.getElementById('msg').textContent = "Happy Birthday, Siddharth! Refresh in a moment — Kusum is unwrapping it now 💌";
+    document.getElementById('count').innerHTML = `<div style="grid-column:span 4"><strong>11 Dec</strong><small>Happy Birthday, Bebu</small></div>`;
+    document.getElementById('msg').textContent = "It's time — refresh in a moment to open your gift";
     return;
   }
   const u = [['days',864e5],['hrs',36e5],['min',6e4],['sec',1e3]].map(([l,ms]) => {
@@ -160,23 +202,29 @@ tick();
 setInterval(tick, 1000);
 
 const cv = document.getElementById('fx'), ctx = cv.getContext('2d');
-const GLYPHS = ['🌸','❤️','🌻','✨','💛'];
+const GLYPHS = ['🌸','🌼','🌻','🌺','✨','💛','✦'];
 let parts = [], running = false;
 function fit(){
-  cv.width = innerWidth * devicePixelRatio;
-  cv.height = innerHeight * devicePixelRatio;
-  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(innerWidth * dpr);
+  cv.height = Math.round(innerHeight * dpr);
+  cv.style.width = innerWidth + 'px';
+  cv.style.height = innerHeight + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 fit(); addEventListener('resize', fit);
 function burst(x, y, n){
   for(let i = 0; i < n; i++){
-    const a = Math.random() * Math.PI * 2, s = 2 + Math.random() * 5;
-    parts.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s - 2.4, g: .14, life: 65 + Math.random()*30, t: 0, s: 14 + Math.random()*12, ch: GLYPHS[i % GLYPHS.length] });
+    const a = (Math.PI * 2 * i) / n + (Math.random() - .5) * .35;
+    const s = 2.2 + Math.random() * 5.2;
+    parts.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s - 2.6, g: .14, life: 68 + Math.random()*28, t: 0, s: 15 + Math.random()*11, ch: GLYPHS[i % GLYPHS.length] });
   }
   if(!running){ running = true; requestAnimationFrame(loop); }
 }
 function loop(){
   ctx.clearRect(0, 0, innerWidth, innerHeight);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
   parts = parts.filter(p => p.t < p.life && p.y < innerHeight + 40);
   for(const p of parts){
     p.t++; p.vy += p.g; p.x += p.vx; p.y += p.vy;
@@ -188,7 +236,7 @@ function loop(){
   if(parts.length) requestAnimationFrame(loop);
   else { running = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
 }
-addEventListener('pointerdown', e => burst(e.clientX, e.clientY, 14));
+addEventListener('pointerdown', e => burst(e.clientX, e.clientY, 18));
 </script>
 </body>
 </html>
