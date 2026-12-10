@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Bebu — 11.12.2026 ✦</title>
+<meta name="description" content="Something thoughtful is waiting for you, Siddharth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Story+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F7F3EA;
+  --indigo:#3F409E;
+  --indigo-dark:#2F2F80;
+  --violet:#5849B4;
+  --lavender:#6A52C4;
+  --amethyst:#935BBE;
+  --blush:#F5CBD4;
+  --petal:#F8E2E5;
+  --wheat:#E5D7A2;
+  --midnight:#23214F;
+  --ink:#1D1B3A;
+  --serif:"Cormorant Garamond", Georgia, serif;
+  --sans:"Archivo", system-ui, sans-serif;
+  --script:"Story Script", cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  min-height:100vh;
+  background-color:var(--cream);
+  color:#FFFFFF;
+  font-family:var(--sans);
+  display:grid;
+  place-items:stretch;
+  padding:clamp(10px, 1.5vw, 22px);
+  -webkit-font-smoothing:antialiased;
+  user-select:none;
+}
+
+.card{
+  position:relative;
+  z-index:2;
+  width:100%;
+  min-height:calc(100vh - clamp(20px, 3vw, 44px));
+  padding:46px 28px 160px;
+  border-radius:clamp(22px, 2.6vw, 36px);
+  overflow:hidden;
+  background:
+    radial-gradient(2px 2px at 14% 20%, #E5D7A2 99%, transparent),
+    radial-gradient(1.5px 1.5px at 30% 12%, #FFF 99%, transparent),
+    radial-gradient(2px 2px at 72% 18%, #F5CBD4 99%, transparent),
+    radial-gradient(1.5px 1.5px at 86% 26%, #E5D7A2 99%, transparent),
+    radial-gradient(ellipse 75% 42% at 50% 18%, rgba(147,91,190,.36), transparent 72%),
+    linear-gradient(180deg, var(--indigo-dark) 0%, var(--indigo) 54%, var(--violet) 84%, #7A63CA 100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  box-shadow:0 26px 60px rgba(29, 27, 58, 0.22);
+}
+@media (max-width:480px){
+  .card{padding:36px 20px 130px;border-radius:22px}
+}
+
+.mt-bg{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  width:100%;height:clamp(140px, 22vh, 220px);
+  pointer-events:none;
+}
+
+.kusum-peek{
+  width:108px;
+  height:108px;
+  margin-bottom:8px;
+  position:relative;
+  z-index:2;
+  filter:drop-shadow(0 12px 22px rgba(29,27,58,.28));
+  animation:floaty 3.6s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+.eyebrow{
+  position:relative;z-index:2;
+  font-family:var(--sans);
+  font-weight:300;
+  font-size:11.5px;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:var(--wheat);
+}
+
+h1{
+  position:relative;z-index:2;
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(46px, 8.8vw, 76px);
+  line-height:0.88;
+  letter-spacing:-0.02em;
+  margin:14px 0 28px;
+  color:#FFFFFF;
+}
+h1 em{
+  font-style:italic;
+  color:var(--blush);
+}
+
+.count{
+  position:relative;z-index:2;
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:12px;
+  width:100%;
+  max-width:430px;
+}
+@media (max-width:420px){
+  .count{gap:8px}
+}
+.count div{
+  background:rgba(255,255,255,.11);
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;
+  padding:16px 6px 14px;
+}
+.count strong{
+  display:block;
+  font-family:var(--serif);
+  font-weight:500;
+  font-variant-numeric:tabular-nums;
+  font-size:clamp(32px, 6vw, 44px);
+  line-height:0.95;
+  margin-bottom:6px;
+  color:#FFFFFF;
+}
+.count small{
+  display:block;
+  font-family:var(--sans);
+  font-weight:500;
+  font-size:10px;
+  color:var(--blush);
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+}
+
+.sub{
+  position:relative;z-index:2;
+  margin-top:26px;
+  font-family:var(--script);
+  font-size:26px;
+  color:var(--wheat);
+  line-height:1.25;
+}
+.hint{
+  position:relative;z-index:2;
+  margin-top:8px;
+  font-size:11px;
+  font-weight:400;
+  color:rgba(255,255,255,.68);
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main class="card">
+  <!-- Mini Kusum peeking with glasses -->
+  <svg class="kusum-peek" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+    <!-- Glow -->
+    <circle cx="70" cy="70" r="62" fill="rgba(248,226,229,0.12)"/>
+    <!-- Wavy hair back -->
+    <path d="M35 66 C30 34 48 18 70 18 C92 18 110 34 105 66 C108 86 102 104 94 110 H46 C38 104 32 86 35 66 Z" fill="#231B2E" stroke="#1D1B3A" stroke-width="2.2"/>
+    <!-- Sweater & collar -->
+    <path d="M40 128 C42 102 53 93 70 93 C87 93 98 102 100 128 Z" fill="#F5CBD4" stroke="#1D1B3A" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M58 93 Q70 101 82 93" stroke="#9E4D97" stroke-width="2.4" fill="none"/>
+    <!-- Neck & head -->
+    <rect x="63" y="81" width="14" height="15" rx="6" fill="#ECC3AA"/>
+    <circle cx="70" cy="60" r="24" fill="#F2CBB4" stroke="#1D1B3A" stroke-width="2.1"/>
+    <!-- Side hair swoop bangs -->
+    <path d="M46 58 C47 40 60 32 75 34 C86 35 94 44 94 58 C88 46 78 44 68 46 C59 47 51 50 46 58 Z" fill="#231B2E"/>
+    <!-- Blush -->
+    <ellipse cx="53" cy="66" rx="4.5" ry="2.6" fill="#EB828D" opacity=".55"/>
+    <ellipse cx="87" cy="66" rx="4.5" ry="2.6" fill="#EB828D" opacity=".55"/>
+    <!-- Eyes & lashes -->
+    <circle cx="60" cy="60" r="2.6" fill="#1D1B3A"/><circle cx="80" cy="60" r="2.6" fill="#1D1B3A"/>
+    <circle cx="59" cy="59" r=".9" fill="#FFF"/><circle cx="79" cy="59" r=".9" fill="#FFF"/>
+    <!-- Glasses -->
+    <circle cx="59" cy="60" r="9.5" fill="rgba(255,255,255,.16)" stroke="#1D1B3A" stroke-width="2.2"/>
+    <circle cx="81" cy="60" r="9.5" fill="rgba(255,255,255,.16)" stroke="#1D1B3A" stroke-width="2.2"/>
+    <path d="M68.5 60 H71.5 M49.5 59 L46 57 M90.5 59 L94 57" stroke="#1D1B3A" stroke-width="2"/>
+    <!-- Smile -->
+    <path d="M64 71 Q70 76 76 71" stroke="#1D1B3A" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <!-- Waving hand -->
+    <circle cx="104" cy="98" r="7.5" fill="#F2CBB4" stroke="#1D1B3A" stroke-width="2"/>
+  </svg>
+
+  <span class="eyebrow">For Siddharth · Storyboard in progress</span>
+  <h1>Something <em>quietly magical</em><br>is waiting, Bebu</h1>
+  <div class="count" id="count"></div>
+  <p class="sub" id="msg">Unlocks 11 Dec at 12:00 AM · made by your student</p>
+  <p class="hint">tap anywhere for sparkles</p>
+
+  <!-- Layered Kathmandu Valley & Himalayan ridge silhouette -->
+  <svg class="mt-bg" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 154 L150 74 L300 126 L490 38 L660 116 L840 26 L1020 108 L1210 48 L1360 110 L1440 88 L1440 220 L0 220 Z" fill="#2F2F80" opacity=".48"/>
+    <path d="M0 176 Q220 122 440 162 Q680 110 960 164 Q1220 128 1440 166 L1440 220 L0 220 Z" fill="#2F2F80" opacity=".76"/>
+    <path d="M402 142 L416 122 L430 142 Z M408 126 L416 108 L424 126 Z" fill="#23214F"/>
+    <circle cx="416" cy="106" r="2.5" fill="#E5D7A2"/>
+    <path d="M0 198 Q260 174 520 198 T1040 190 T1440 196 L1440 220 L0 220 Z" fill="#23214F" opacity=".9"/>
+  </svg>
+</main>
+
+<canvas id="fx"></canvas>
+
+<script>
+const TARGET = new Date("2026-12-11T00:00:00").getTime();
+
+function tick(){
+  let d = Math.max(0, TARGET - Date.now());
+  if (d === 0){
+    document.getElementById('count').innerHTML = `<div style="grid-column:span 4"><strong>11 Dec</strong><small>Happy Birthday, Bebu</small></div>`;
+    document.getElementById('msg').textContent = "It's time — refresh in a moment to open your gift";
+    return;
+  }
+  const u = [['days',864e5],['hrs',36e5],['min',6e4],['sec',1e3]].map(([l,ms]) => {
+    const v = Math.floor(d / ms); d -= v * ms; return [l, v];
+  });
+  document.getElementById('count').innerHTML = u.map(([l,v]) => `<div><strong>${String(v).padStart(2,'0')}</strong><small>${l}</small></div>`).join('');
+}
+tick();
+setInterval(tick, 1000);
+
+const cv = document.getElementById('fx'), ctx = cv.getContext('2d');
+const GLYPHS = ['🌸','💜','✨','🌈','🪻','💛','✦'];
+let parts = [], running = false;
+function fit(){
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(innerWidth * dpr);
+  cv.height = Math.round(innerHeight * dpr);
+  cv.style.width = innerWidth + 'px';
+  cv.style.height = innerHeight + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+fit(); addEventListener('resize', fit);
+function burst(x, y, n){
+  for(let i = 0; i < n; i++){
+    const a = (Math.PI * 2 * i) / n + (Math.random() - .5) * .35;
+    const s = 2.2 + Math.random() * 5.2;
+    parts.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s - 2.6, g: .14, life: 68 + Math.random()*28, t: 0, s: 15 + Math.random()*11, ch: GLYPHS[i % GLYPHS.length] });
+  }
+  if(!running){ running = true; requestAnimationFrame(loop); }
+}
+function loop(){
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  parts = parts.filter(p => p.t < p.life && p.y < innerHeight + 40);
+  for(const p of parts){
+    p.t++; p.vy += p.g; p.x += p.vx; p.y += p.vy;
+    ctx.globalAlpha = Math.max(0, 1 - p.t / p.life);
+    ctx.font = `${p.s}px serif`;
+    ctx.fillText(p.ch, p.x, p.y);
+  }
+  ctx.globalAlpha = 1;
+  if(parts.length) requestAnimationFrame(loop);
+  else { running = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+}
+addEventListener('pointerdown', e => burst(e.clientX, e.clientY, 18));
+</script>
+</body>
+</html>
