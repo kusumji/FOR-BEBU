@@ -1384,14 +1384,14 @@ body.full-page .slide-only-next{display:none!important}
   <div class="wrap">
     <div class="cover-left-spread">
       <div class="cover-num-row">
-        <span class="cover-big-25">25</span>
+        <span class="cover-big-25">26</span>
         <span class="cover-cake-emoji" aria-hidden="true">🎂</span>
       </div>
       <h1 class="cover-bday-title">Happy Birthday, baby!</h1>
       <p class="cover-toast-note">
         Today the man who means everything to me was born in this whole world. Let me raise a toast to the man I love the most in the entire universe — my <strong>Bebu</strong>. Thank you for being born today; I get to have you, hold you, and call ourselves <em>us</em> only because you were born on this very day. And honestly, I’m endlessly thankful to your mother too for bringing you into this world for me. 🥂💜
       </p>
-      <p class="cover-meta-line">11 Dec · Turning 25 · For <span id="m-client">Bebu</span></p>
+      <p class="cover-meta-line">11 Dec · Turning 26 · For <span id="m-client">Bebu</span></p>
     </div>
 
     <div class="hero-card cover-right-spread" id="hero-card" style="background:none;border:0;box-shadow:none;padding:0">
@@ -1873,7 +1873,7 @@ body.full-page .slide-only-next{display:none!important}
 const CONFIG = {
   name: "Bebu",
   fullName: "Siddharth Dwivedi (Bebu)",
-  age: 25,
+  age: 26,
   birthday: "2026-12-11T00:00:00",
 
   ticker: [
@@ -1930,9 +1930,7 @@ const CONFIG = {
       text: "When two rhinos chased us through Chitwan’s trees, I was terrified—and my heart went straight to my mum and to you. When I got home safe, I called and told you I loved you, and we became boyfriend and girlfriend.",
       photo: "04.jpg",
       caption: "Always my hero when things get wild ❤️",
-      song: {
-        title: "This is how I felt when I said “I love you”"
-      },
+      song: null,
       nextGo: 5, nextLabel: "Unlock Chapter 05 →"
     },
     5: {
@@ -2674,7 +2672,7 @@ function startChapterChallenge(n){
     <div id="k-cloud" role="status" aria-live="polite">
       <button id="k-cloud-x" type="button" aria-label="Hide bubble">✕</button>
       <div id="k-cloud-who">Mini Kusum · Narrator</div>
-      <div id="k-cloud-msg">Happy 25th Birthday, Bebu!! Tap Next Page inside our binder &amp; watch me flip it 💜</div>
+      <div id="k-cloud-msg">Happy 26th Birthday, Bebu!! Tap Next Page inside our binder &amp; watch me flip it 💜</div>
     </div>`;
   document.body.appendChild(guide);
 
@@ -2767,7 +2765,7 @@ function startChapterChallenge(n){
   }
 
   const IDLE_LINES = [
-    'Happy 25th Birthday, Bebu!! Grab me with your cursor to move me anywhere 💜',
+    'Happy 26th Birthday, Bebu!! Grab me with your cursor to move me anywhere 💜',
     'Tap Next Page &amp; watch me walk to the bottom of the right page to flip our binder 📖',
     'Tap our stacked Polaroid photos on the cover to cycle memories ✨',
     'Every chapter reveals your memory reward right on the Left Page 🎁'
@@ -2842,7 +2840,7 @@ function startChapterChallenge(n){
     const t = e.target;
     if (!t || t.closest('#kusum-guide')) return;
     if (t.closest('.pola-stack')) say('I love you, Bebu 💜 Tap Next Page whenever you’re ready to play!!', 'flip');
-    else if (t.closest('.cover-num-row')) say('25 &amp; forever grateful you were born today, baby 🥂🎂');
+    else if (t.closest('.cover-num-row')) say('26 &amp; forever grateful you were born today, baby 🥂🎂');
     else if (t.closest('#draw-toggle')) say('Oooh draw a little doodle or heart right on our story! 🖍️');
     else if (t.closest('.ux-chk') || t.closest('#ux-outer')) say('Hint from your student: concentric corners = inner (14) + padding (16) = 30px 👀');
     else if (t.closest('.ux-typo-group')) say('Make the heading at least 22px, 6px bigger than body, and crisp dark contrast!');
@@ -2951,7 +2949,7 @@ function goSlideImmediate(idx){
 function announceSlide(slideIdx){
   if (restoring || !window._kusum) return;
   const intro = slideIdx === 0
-    ? 'Happy 25th Birthday, baby!! Tap our Polaroid stack or click Next Page to turn to the game 📖💜'
+    ? 'Happy 26th Birthday, baby!! Tap our Polaroid stack or click Next Page to turn to the game 📖💜'
     : slideIdx <= 7 && CONVO_COPY[slideIdx]
       ? ($('#kg-' + slideIdx)?.classList.contains('open') ? CONVO_COPY[slideIdx].ask : CONVO_COPY[slideIdx].ask + ' 👆 Tap me or Start!')
       : slideIdx === 8 ? 'All 24 memories unlocked!! Tap any polaroid to reveal &amp; zoom 📸'
